@@ -19,6 +19,7 @@ brew install nuggocto/tap/kickoutchi
 
 | Formula | Project |
 | --- | --- |
+| `hyakume` | https://hyakume.org |
 | `kickoutchi` | https://github.com/nuggocto/kickoutchi |
 | `orifude` | https://github.com/nuggocto/orifude |
 
@@ -30,3 +31,8 @@ release notes.
 
 More formulae can be added under `Formula/*.rb` as other projects publish
 Homebrew releases.
+
+## Hyakume
+
+On a Mac with Apple silicon, run `brew install nuggocto/tap/hyakume`.
+Start the terminal demo with `hyakume demo` and press `q` to quit.
