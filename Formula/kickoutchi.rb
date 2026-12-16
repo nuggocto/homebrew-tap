@@ -1,25 +1,25 @@
 class Kickoutchi < Formula
   desc "A clean TUI and CLI port janitor: see which process owns each open local port and kick it out safely"
   homepage "https://kickoutchi.com"
-  version "1.7.4"
+  version "1.8.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/nuggocto/kickoutchi/releases/download/v1.7.4/kickoutchi-aarch64-apple-darwin.tar.xz"
-      sha256 "af089eaf66d0c14e3a6a27fae1ce9ccaf23d4ab65a3f2bfc8f0a11c1ecfb7d82"
+      url "https://github.com/nuggocto/kickoutchi/releases/download/v1.8.0/kickoutchi-aarch64-apple-darwin.tar.xz"
+      sha256 "459578dbdcfe83b923911689dda828e1037a84ed25020916bde868a228e50acb"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/nuggocto/kickoutchi/releases/download/v1.7.4/kickoutchi-x86_64-apple-darwin.tar.xz"
-      sha256 "01d22abc99dc5c9551e437f3fd560caf48832ebfcdc0427419dca2eb09f92756"
+      url "https://github.com/nuggocto/kickoutchi/releases/download/v1.8.0/kickoutchi-x86_64-apple-darwin.tar.xz"
+      sha256 "4ed2b5d8b4a4a0994a89346504a9869a6133182b6ab6cd3e25ee5edf959bb960"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/nuggocto/kickoutchi/releases/download/v1.7.4/kickoutchi-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "00822d04558fdc558a106a96bf6639696f51beb56d9fa74dfb3b33a6bfbc5720"
+      url "https://github.com/nuggocto/kickoutchi/releases/download/v1.8.0/kickoutchi-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "79c929e82f7b3e6160f38a3cfef214e298dcf6c972eedf1c6c0ebeed845bc7f4"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/nuggocto/kickoutchi/releases/download/v1.7.4/kickoutchi-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "25d4e17e951f1edceb13c718ff75a76f44541f1c4157c052eff0027929b1127a"
+      url "https://github.com/nuggocto/kickoutchi/releases/download/v1.8.0/kickoutchi-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "45768dce878160e04dd45c38617086dbd1b844c091d0a7248857fbaf301b4fed"
     end
   end
   license "MIT"
